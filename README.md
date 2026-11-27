@@ -1,5 +1,20 @@
 # 💫 About Me:
-air gesture controller<br>learning dsa in python<br>enthusiastic and willing to learn new skills
+const developer = {
+  name: "Umang Agrawal",
+  github: "UmangAgrwl213",
+  role: "Full-Stack Software Engineer",
+  focusAreas: [
+    "Modern Full-Stack Web Applications (TypeScript, React, Next.js)",
+    "Relational Database Architecture & ORMs (PostgreSQL, Prisma)",
+    "Payment Gateways & Authentication (Stripe, Razorpay, Clerk)",
+    "Computer Vision, Python Automation & Data Workflows"
+  ],
+  openTo: [
+    "Software Engineering Roles",
+    "Full-Stack Development",
+    "Open Source Collaboration"
+  ]
+};
 
 
 # 💻 Tech Stack:
